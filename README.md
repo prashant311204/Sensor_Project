@@ -98,7 +98,7 @@ The best-performing model is selected based on evaluation results.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/Sensor-Fault-Detection.git
+git clone https://github.com/prashant311204/Sensor-Fault-Detection.git
 ```
 
 ### 2. Navigate to Project Directory
@@ -176,14 +176,16 @@ The prediction pipeline:
 - Implement automated model retraining.
 - Add model performance monitoring.
 
+
 ## 👨‍💻 Author
 
-**Prashant Kumar Puri**
+Prashant Kumar Puri
 
 B.Tech – Artificial Intelligence and Machine Learning
-
 Nalanda College of Engineering, Chandi
 
-**Areas of Interest:** Data Analytics | Machine Learning | Python | SQL | Power BI
+GitHub:https://github.com/prashant311204
 
----
+LinkedIn:https://www.linkedin.com/in/prashant-kumar-puri-4a9172320/
+
+Email:prashantkumarpuri1@gmail.com
